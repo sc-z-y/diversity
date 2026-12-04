@@ -1,0 +1,25 @@
+# Core stack for SMD (NoveltyBench / ProtoQA / IFEval / GPQA)
+torch>=2.1
+transformers>=4.51
+datasets>=2.18
+accelerate>=0.30
+
+# Paraphrase-robust metric P@tau
+sentence-transformers>=3.0
+
+# Luna partitioner (API)
+openai>=1.30
+
+# IFEval official evaluation
+absl-py>=1.4
+langdetect>=1.0.9
+nltk>=3.8
+immutabledict>=4.0
+
+# Utilities
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.66
+
+# Note: Qwen3.5 (qwen3_5 architecture) needs transformers >= 5.21.
+# Use a separate environment if your main stack is transformers 4.x.
